@@ -142,14 +142,13 @@
                     <Item>l10n/zh_Hant_HK/wilco_leader_toyotomihideyoshi.vtt</Item>
                 </ImportFiles>
 
-                <ImportFiles locale="th_TH">
-                    <Item>l10n/th_TH/wilco_leader_toyotomihideyoshi.vtt</Item>
-                </ImportFiles>
-
 				<UpdateIcons>
 					<Item>data/icons/card-icons.xml</Item>
 				</UpdateIcons>
-			</Actions>
+			
+			<ImportFiles locale="th_TH">
+                    <Item>l10n/th_TH/wilco_leader_toyotomihideyoshi.vtt</Item>
+                </ImportFiles></Actions>
 		</ActionGroup>
 		<ActionGroup id="age-antiquity-toyotomi-hideyoshi" scope="game" criteria="antiquity-age-current">
 			<Actions>
@@ -283,11 +282,10 @@
 				<ImportFiles locale="zh_Hant_HK">
 					<Item>l10n/zh_Hant_HK/wilco_leader_toyotomihideoyoshi.vtt</Item>
 				</ImportFiles>
-
-				<ImportFiles locale="th_TH">
+			
+			<ImportFiles locale="th_TH">
 					<Item>l10n/th_TH/wilco_leader_toyotomihideyoshi.vtt</Item>
-				</ImportFiles>
-			</Actions>
+				</ImportFiles></Actions>
 		</ActionGroup>
 	</ActionGroups>
 	<LocalizedText>

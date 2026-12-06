@@ -63,14 +63,6 @@
 					<Item>data/movies.xml</Item>
 				</UpdateDatabase>
 
-				<ImportFiles locale="th_TH">
-					<Item>l10n/th_TH/wilco_civ_antiquity_heian_defeat.vtt</Item>
-					<Item>l10n/th_TH/wilco_civ_antiquity_heian_legacy_culture.vtt</Item>
-					<Item>l10n/th_TH/wilco_civ_antiquity_heian_legacy_economic.vtt</Item>
-					<Item>l10n/th_TH/wilco_civ_antiquity_heian_legacy_military.vtt</Item>
-					<Item>l10n/th_TH/wilco_civ_antiquity_heian_legacy_science.vtt</Item>
-				</ImportFiles>
-
 				<ImportFiles locale="de_DE">
 					<Item>l10n/de_DE/wilco_civ_antiquity_heian_defeat.vtt</Item>
 					<Item>l10n/de_DE/wilco_civ_antiquity_heian_legacy_culture.vtt</Item>
@@ -158,7 +150,14 @@
 					<Item>l10n/zh_Hant_HK/wilco_civ_antiquity_heian_legacy_military.vtt</Item>
 					<Item>l10n/zh_Hant_HK/wilco_civ_antiquity_heian_legacy_science.vtt</Item>
 				</ImportFiles>
-			</Actions>
+			
+			<ImportFiles locale="th_TH">
+					<Item>l10n/th_TH/wilco_civ_antiquity_heian_defeat.vtt</Item>
+					<Item>l10n/th_TH/wilco_civ_antiquity_heian_legacy_culture.vtt</Item>
+					<Item>l10n/th_TH/wilco_civ_antiquity_heian_legacy_economic.vtt</Item>
+					<Item>l10n/th_TH/wilco_civ_antiquity_heian_legacy_military.vtt</Item>
+					<Item>l10n/th_TH/wilco_civ_antiquity_heian_legacy_science.vtt</Item>
+				</ImportFiles></Actions>
 		</ActionGroup>
 		<ActionGroup id="heian-text" scope="game" criteria="always">
 			<Actions>

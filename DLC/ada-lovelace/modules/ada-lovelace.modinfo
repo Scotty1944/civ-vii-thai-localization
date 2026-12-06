@@ -90,10 +90,6 @@
 					<Item>l10n/de_DE/wilco_leader_adalovelace.vtt</Item>
 				</ImportFiles>
 
-				<ImportFiles locale="th_TH">
-					<Item>l10n/th_TH/wilco_leader_adalovelace.vtt</Item>
-				</ImportFiles>
-
 				<ImportFiles locale="es_ES">
 					<Item>l10n/es_ES/wilco_leader_adalovelace.vtt</Item>
 				</ImportFiles>
@@ -136,7 +132,10 @@
 				<UpdateIcons>
 					<Item>data/icons/card-icons.xml</Item>
 				</UpdateIcons>
-			</Actions>
+			
+			<ImportFiles locale="th_TH">
+					<Item>l10n/th_TH/wilco_leader_adalovelace.vtt</Item>
+				</ImportFiles></Actions>
 		</ActionGroup>
 		<ActionGroup id="age-antiquity-current" scope="game" criteria="antiquity-age-current">
 			<Actions>
@@ -231,10 +230,6 @@
                     <Item>l10n/de_DE/wilco_leader_adalovelace.vtt</Item>
                 </ImportFiles>
 
-				 <ImportFiles locale="th_TH">
-                    <Item>l10n/th_TH/wilco_leader_adalovelace.vtt</Item>
-                </ImportFiles>
-
                 <ImportFiles locale="es_ES">
                     <Item>l10n/es_ES/wilco_leader_adalovelace.vtt</Item>
                 </ImportFiles>
@@ -274,7 +269,10 @@
                 <ImportFiles locale="zh_Hant_HK">
                     <Item>l10n/zh_Hant_HK/wilco_leader_adalovelace.vtt</Item>
                 </ImportFiles>
-			</Actions>
+			
+			<ImportFiles locale="th_TH">
+                    <Item>l10n/th_TH/wilco_leader_adalovelace.vtt</Item>
+                </ImportFiles></Actions>
 		</ActionGroup>
 	</ActionGroups>
 	<LocalizedText>
